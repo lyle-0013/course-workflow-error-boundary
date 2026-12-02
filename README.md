@@ -54,4 +54,5 @@ The example above stays intentionally small. A few things to wire up for real us
 
 ## Further reading
 
+- [Flagged Pricing: 3 Checks for Lightweight Backend Error Capture API Without Replay](docs/flagged-pricing-3-checks-for-lightweight-backend-5yxeg6.md)
 - [Commerce Incident Evidence: Batch Ingestion for a Hosted KPI Dashboard Backend API](docs/commerce-incident-evidence-batch-ingestion-for-a-182ktk.md)
